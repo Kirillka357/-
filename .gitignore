@@ -1,0 +1,14 @@
+/build/
+/build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/.qt/
+/.idea/
+/.vscode/
+*.user
+*.obj
+*.o
+*.exe
+*.dll
+.ninja_deps
+.ninja_log
